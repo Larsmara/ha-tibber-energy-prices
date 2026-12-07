@@ -1,7 +1,6 @@
 """Pure price parsing and interval selection."""
 from datetime import datetime, timedelta, timezone
 from decimal import Decimal
-import math
 
 INTERVAL = timedelta(minutes=15)
 KEYS = ("ordinary", "adjusted", "grid", "effective")
@@ -19,8 +18,8 @@ def parse_item(item):
     start = start.astimezone(timezone.utc)
     consumption = item["consumption"]
     ordinary = number(consumption["price"])
-    adjusted = number(consumption.get("subsidizedPrice", ordinary))
-    grid = number(consumption.get("thirdPartyPrice", 0))
+    adjusted = number(ordinary if consumption.get("subsidizedPrice") is None else consumption["subsidizedPrice"])
+    grid = number(0 if consumption.get("thirdPartyPrice") is None else consumption["thirdPartyPrice"])
     return start, dict(zip(KEYS, map(float, (ordinary, adjusted, grid, adjusted + grid))))
 
 def current(rows, now):
