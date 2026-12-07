@@ -1,0 +1,16 @@
+{
+  "domain": "tibber_energy_prices",
+  "name": "Tibber Energy Prices",
+  "version": "0.1.0",
+  "config_flow": true,
+  "dependencies": [
+    "application_credentials"
+  ],
+  "documentation": "https://github.com/Larsmara/ha-tibber-energy-prices",
+  "issue_tracker": "https://github.com/Larsmara/ha-tibber-energy-prices/issues",
+  "codeowners": [
+    "@Larsmara"
+  ],
+  "iot_class": "cloud_polling",
+  "integration_type": "service"
+}
