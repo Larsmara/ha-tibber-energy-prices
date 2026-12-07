@@ -1,0 +1,26 @@
+{
+  "config": {
+    "step": {
+      "home": {
+        "title": "Select home",
+        "data": {
+          "home_id": "Home"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Reconnect Tibber",
+        "description": "Sign in again to restore access."
+      }
+    },
+    "abort": {
+      "cannot_connect": "Could not retrieve Tibber homes.",
+      "wrong_account": "The original home is not accessible.",
+      "no_homes": "No homes found.",
+      "already_configured": "Home already configured.",
+      "reauth_successful": "Reauthentication successful."
+    }
+  },
+  "application_credentials": {
+    "description": "Create a client at https://data-api.tibber.com/ and enter its credentials here."
+  }
+}
