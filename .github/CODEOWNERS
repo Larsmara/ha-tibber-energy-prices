@@ -1,0 +1,12 @@
+# Owner review for governing and security-sensitive paths.
+# Ordinary changes remain subject to approved scope and verification.
+/.github/ @Larsmara
+/.agents/ @Larsmara
+/.claude/ @Larsmara
+AGENTS.md @Larsmara
+CLAUDE.md @Larsmara
+CODEOWNERS @Larsmara
+/docs/security/ @Larsmara
+/custom_components/tibber_energy_prices/application_credentials.py @Larsmara
+/custom_components/tibber_energy_prices/config_flow.py @Larsmara
+/custom_components/tibber_energy_prices/api.py @Larsmara
